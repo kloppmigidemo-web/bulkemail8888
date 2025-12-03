@@ -1,0 +1,12 @@
+{
+  "name": "bulk-email-sender",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple bulk email sender application with a serverless backend.",
+  "scripts": {
+    "build": "echo 'No frontend build step needed. Deploying static files and serverless function.'"
+  },
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.3"
+  }
+}

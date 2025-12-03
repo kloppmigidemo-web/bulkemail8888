@@ -1,0 +1,5 @@
+{
+  "name": "Bulk Email Sender",
+  "description": "Upload an Excel file of emails, write your message, and send a bulk email campaign via SendGrid.",
+  "requestFramePermissions": []
+}
